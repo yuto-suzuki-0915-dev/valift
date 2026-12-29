@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f7f9f5">
-<title>Valift | 価値が報われる仕組みを。</title>
-<meta name="description" content="Web制作、維持管理、業務のデジタル化を通じて、価値を持続可能な成果へ。">
+<title>Webサイト制作・運用支援｜Valift 鈴木優斗</title>
+<meta name="description" content="Valiftの鈴木優斗が、個人事業主・中小企業・地域団体のWebサイトを企画・デザインから制作、公開後の更新まで一貫して担当します。自主制作デモとサービス内容をご覧いただけます。">
 <style>
 :root{--bg:#f7f9f5;--ink:#142b27;--muted:#64746b;--line:#dce3d9;--accent:#daf65d;--deep:#102d27;--white:#fff;--max:1240px}
 *{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,system-ui,sans-serif;font-size:16px;line-height:1.8;-webkit-font-smoothing:antialiased}button,input{font:inherit}a{color:inherit;text-decoration:none}button{cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid #77a900;outline-offset:4px}img,canvas{display:block;max-width:100%}.wrap{width:min(var(--max),calc(100% - 100px));margin-inline:auto}.header{position:relative;padding:29px 0 24px}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{color:var(--ink);font-size:33px;font-weight:850;letter-spacing:-2.65px;line-height:1;display:inline-flex;align-items:center;gap:9px}.mark{position:relative;width:29px;height:28px;display:inline-block}.mark:before,.mark:after{content:"";position:absolute;left:2px;width:9px;border-radius:2px;background:currentColor;transform:skew(-24deg)}.mark:before{height:17px;bottom:3px;transform:skew(24deg)}.mark:after{left:13px;height:25px;bottom:2px}.brand em{font-style:normal;color:#86a92c}.navlinks{display:flex;align-items:center;gap:30px;color:#32483f;font-size:14px;font-weight:600}.navlinks a:not(.navcta):hover{color:#759728}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;font-weight:700;line-height:1.35;border-radius:8px;padding:15px 23px;border:1px solid var(--deep);background:var(--deep);color:white;transition:background .2s,transform .2s;white-space:nowrap}.navcta{font-size:13px;padding:13px 19px}.btn:hover,.navcta:hover{background:#2c5042;transform:translateY(-2px)}.menu{display:none;border:0;background:none;padding:9px;width:42px;height:42px}.menu span{display:block;height:2px;width:24px;background:var(--deep);margin:5px auto}
@@ -35,33 +35,48 @@ dialog{padding:0;border:0;border-radius:15px;max-width:min(760px,calc(100vw - 28
 .hero-stage .btn.secondary{background:#183e2d75;color:#f1f9ed;border:1px solid #83a88788}
 .hero-stage .btn.secondary:hover{background:#315744}
 .hero-stage .replay{position:absolute;bottom:20px;right:22px;z-index:2}
-.hero-unified+.about{border-top:0;padding-top:45px}
+.hero-unified+.work{border-top:0;padding-top:45px}
 @media(max-width:1050px){.hero-stage{width:calc(100% - 46px);min-height:580px}.hero-unified{padding-bottom:70px}}
-@media(max-width:760px){.hero-unified{padding:2px 0 35px}.hero-stage{padding:57px 20px 70px;width:calc(100% - 24px);min-height:560px;border-radius:10px}.hero-stage .eyebrow{font-size:11px;letter-spacing:.12em}.hero-stage h1{font-size:clamp(35px,9.5vw,60px);margin:20px 0 29px;letter-spacing:-.045em}.hero-stage p{font-size:15px;line-height:1.9;max-width:390px;margin-bottom:25px}.hero-stage .btn{font-size:14px;padding:13px 15px}.hero-stage .hero-actions{gap:8px}.hero-stage .replay{bottom:14px;right:15px;width:35px;height:35px}.hero-unified+.about{padding-top:36px}}
+@media(max-width:760px){.hero-unified{padding:2px 0 35px}.hero-stage{padding:57px 20px 70px;width:calc(100% - 24px);min-height:560px;border-radius:10px}.hero-stage .eyebrow{font-size:11px;letter-spacing:.12em}.hero-stage h1{font-size:clamp(35px,9.5vw,60px);margin:20px 0 29px;letter-spacing:-.045em}.hero-stage p{font-size:15px;line-height:1.9;max-width:390px;margin-bottom:25px}.hero-stage .btn{font-size:14px;padding:13px 15px}.hero-stage .hero-actions{gap:8px}.hero-stage .replay{bottom:14px;right:15px;width:35px;height:35px}.hero-unified+.work{padding-top:36px}}
 @media(max-width:359px){.hero-stage{padding-inline:13px}.hero-stage .hero-actions{flex-direction:column;align-items:center}.hero-stage .hero-actions .btn{min-width:188px}}
 
+@media(max-width:420px){
+  .hero-stage h1{font-size:8.7vw}
+  .hero-stage p br{display:none}
+}
 </style>
 </head>
 <body>
-<header class="header"><div class="wrap nav"><a class="brand" href="#" aria-label="Valift ホーム"><span class="mark" aria-hidden="true"></span>Valift<em>.</em></a><button class="menu" aria-label="メニュー" aria-expanded="false"><span></span><span></span><span></span></button><nav id="nav" class="navlinks" aria-label="メインメニュー"><a href="#about">私たちの考え方</a><a href="#services">サービス</a><a href="#work">制作事例</a><a href="#flow">ご相談の流れ</a><a class="navcta" href="#contact">お問い合わせ</a></nav></div></header>
+<header class="header"><div class="wrap nav"><a class="brand" href="#" aria-label="Valift ホーム"><span class="mark" aria-hidden="true"></span>Valift<em>.</em></a><button class="menu" aria-label="メニュー" aria-expanded="false"><span></span><span></span><span></span></button><nav id="nav" class="navlinks" aria-label="メインメニュー"><a href="#work">制作事例</a><a href="#about">自己紹介</a><a href="#services">サービス</a><a href="#flow">ご相談の流れ</a><a class="navcta" href="#contact">お問い合わせ</a></nav></div></header>
 <main>
 <section class="hero hero-unified" aria-labelledby="hero-title">
   <div class="hero-stage" id="hero-stage">
     <canvas id="network" aria-label="散らばった価値が光の経路となり、キャッチコピーの下でつながるアニメーション" role="img"></canvas>
     <div class="hero-content">
-      <div class="eyebrow">Web &amp; Digital Solutions</div>
-      <h1 id="hero-title">価値が報われる<br><span class="under">仕組みを。</span></h1>
-      <p>ITの力で、届けたい価値を必要な人へ。Webサイト制作から運用改善まで、人や組織が本来の力を発揮できる仕組みをつくります。</p>
-      <div class="hero-actions"><a class="btn" href="#contact">まずはご相談ください</a><a class="btn secondary" href="#services">サービスを見る</a></div>
+      <div class="eyebrow">Valift 代表　鈴木 優斗</div>
+      <h1 id="hero-title">Webサイト制作から<br><span class="under">公開後の運用まで</span></h1>
+      <p>個人事業主・中小企業・地域団体のWebサイトを、<br>企画・デザインから実装、更新まで私が担当します。</p>
+      <div class="hero-actions"><a class="btn" href="#work">制作事例を見る</a><a class="btn secondary" href="#about">自己紹介を見る</a></div>
     </div>
     <button class="replay" type="button" aria-label="アニメーションを再生" title="再生">↻</button>
   </div>
 </section>
-<section id="about" class="section wrap about reveal"><div><div class="section-label">About us</div><h2 class="section-title">価値が、仕組みに<br>埋もれない社会へ。</h2><p class="section-copy">良い活動やサービスであっても、知ってもらう手段や運用の仕組みが整っていなければ、その価値を十分に届けることはできません。</p></div><div class="about-right"><p>Valiftは、ITによって仕組みを改善し、活動や事業が生み出す価値を、本来あるべき成果へとつなげます。</p><p>認知を広げること、運営負担を減らすこと、収益の機会をつくること。私たちは、Web制作をその出発点と考えています。</p><div class="value-flow"><span>本来の価値</span><b>→</b><span>仕組みの改善</span><b>→</b><span>持続可能な成果</span></div></div></section>
+<section id="work" class="work wrap reveal"><div class="section-head"><div><div class="section-label">Works</div><h2 class="section-title">制作事例。</h2></div><p class="section-copy">大会情報を参加者の区分で絞り込める、自主制作のデモです。</p></div><div class="work-grid"><div class="demo-stage" aria-label="地域スポーツ団体サイトの自主制作イメージ"><div class="demo-window"><div class="demo-top"><i></i><i></i><i></i></div><div class="demo-page"><div class="demo-nav"><strong>地域スポーツ協会</strong><span>大会情報　活動紹介　お問い合わせ</span></div><div class="demo-hero"><strong>スポーツでつながる、<br>地域の未来。</strong></div><div class="demo-events"><h4>大会のお知らせ</h4><div class="demo-event"><span>01.17</span><b>新春スポーツ交流大会</b><span class="event-tag">受付中</span></div><div class="demo-event"><span>02.07</span><b>市民スポーツ大会</b><span class="event-tag">案内</span></div><div class="demo-event"><span>02.28</span><b>ジュニア交流会</b><span class="event-tag">案内</span></div></div></div></div></div><div class="work-content"><div class="demo-caption">自主制作デモ</div><h3 class="section-title">地域スポーツ団体の<br>情報発信サイト</h3><p>大会情報やお知らせを、参加者が迷わず見つけられるように。運営側も情報を整理しやすい構成を想定した制作イメージです。</p><div class="work-tags"><span>スマートフォン対応</span><span>大会情報整理</span><span>更新しやすい設計</span></div><button class="text-link" id="open-demo" type="button">大会情報のデモを見る</button></div></div></section>
+<section id="about" class="section wrap about reveal">
+  <div>
+    <div class="section-label">自己紹介</div>
+    <h2 class="section-title">鈴木 優斗</h2>
+    <p class="section-copy">Valiftの屋号で、Webサイトの制作と運用を個人で請け負っています。最初のご相談から公開後の更新まで、私が直接対応します。</p>
+  </div>
+  <div class="about-right">
+    <h3>価値が報われる仕組みを。</h3>
+    <p>私が制作で大切にしているのは、訪れた人が知りたい情報をすぐに見つけられ、運営する人が無理なく更新を続けられることです。</p>
+    <p>たとえば地域のスポーツ団体なら、参加者が自分の出られる大会を探しやすいように、対象や開催日、申込状況を整理します。制作前には、誰がどの情報を更新するかも伺います。</p>
+  </div>
+</section>
 <section id="services" class="services"><div class="wrap reveal"><div class="section-head"><div><div class="section-label">Services</div><h2 class="section-title">できること。</h2></div><p class="section-copy">課題に合わせて、対話から設計、制作、運用まで。必要な仕組みを一緒に考えます。</p></div><div class="service-grid"><article class="service-card"><div class="service-art"><div class="art-web"></div></div><div><h3>Webサイト制作</h3><p>活動やサービスの魅力を整理し、必要な人に届くWebサイトを制作します。</p></div></article><article class="service-card"><div class="service-art"><div class="art-re"></div></div><div><h3>Webサイトのリニューアル</h3><p>既存サイトの課題を見つけ、閲覧しやすさと情報の伝わりやすさを改善します。</p></div></article><article class="service-card"><div class="service-art"><div class="art-ops"></div></div><div><h3>維持管理・運用支援</h3><p>公開して終わりではなく、情報更新や保守、継続的な改善を支援します。</p></div></article><article class="service-card"><div class="service-art"><div class="art-digital"><i></i></div></div><div><h3>業務のデジタル化</h3><p>繰り返しの作業や情報管理など、日々の業務上の課題を個別にご相談いただけます。</p></div></article></div></div></section>
-<section id="work" class="work wrap reveal"><div class="section-head"><div><div class="section-label">Works</div><h2 class="section-title">制作イメージ。</h2></div><p class="section-copy">閲覧する人にも、運営する人にも使いやすい仕組みを。</p></div><div class="work-grid"><div class="demo-stage" aria-label="地域スポーツ団体サイトの自主制作イメージ"><div class="demo-window"><div class="demo-top"><i></i><i></i><i></i></div><div class="demo-page"><div class="demo-nav"><strong>地域スポーツ協会</strong><span>大会情報　活動紹介　お問い合わせ</span></div><div class="demo-hero"><strong>スポーツでつながる、<br>地域の未来。</strong></div><div class="demo-events"><h4>大会のお知らせ</h4><div class="demo-event"><span>01.17</span><b>新春スポーツ交流大会</b><span class="event-tag">受付中</span></div><div class="demo-event"><span>02.07</span><b>市民スポーツ大会</b><span class="event-tag">案内</span></div><div class="demo-event"><span>02.28</span><b>ジュニア交流会</b><span class="event-tag">案内</span></div></div></div></div></div><div class="work-content"><div class="demo-caption">自主制作デモ</div><h3 class="section-title">地域スポーツ団体の<br>情報発信サイト</h3><p>大会情報やお知らせを、参加者が迷わず見つけられるように。運営側も情報を整理しやすい構成を想定した制作イメージです。</p><div class="work-tags"><span>スマートフォン対応</span><span>大会情報整理</span><span>更新しやすい設計</span></div><button class="text-link" id="open-demo" type="button">大会情報のデモを見る</button></div></div></section>
 <section id="flow" class="flow-section"><div class="wrap reveal"><div class="section-label">Process</div><h2 class="section-title">ご相談から、運用まで。</h2><p class="section-copy">現状をお聞きしたうえで、必要なものを一緒に考えます。</p><div class="flow-list"><article class="step"><h3>ご相談</h3><p>現在の課題やご希望をお聞きします。</p></article><article class="step"><h3>ご提案・お見積もり</h3><p>目的や予算に合わせて制作内容をご提案します。</p></article><article class="step"><h3>設計・制作</h3><p>内容をご確認いただきながら制作を進めます。</p></article><article class="step"><h3>公開・運用</h3><p>公開後も必要に応じて運用や改善を支援します。</p></article></div></div></section>
-<section id="contact" class="contact wrap reveal"><div class="contact-panel"><div><div class="section-label">Contact</div><h2>まずは、話してみませんか。</h2><p>今のサイトや日々の業務について、気になっていることをお聞かせください。まだ要件が決まっていなくても大丈夫です。</p></div><div class="contact-action"><a href="mailto:suzuyuto0915@gmail.com?subject=Valiftへのご相談" class="btn">メールで相談する</a><small>メールにてお問い合わせください</small></div></div></section>
+<section id="contact" class="contact wrap reveal"><div class="contact-panel"><div><div class="section-label">Contact</div><h2>まずは、話してみませんか。</h2><p>今のサイトや日々の業務について、気になっていることをお聞かせください。まだ要件が決まっていなくても大丈夫です。</p></div><div class="contact-action"><a href="mailto:suzuyuto0915@gmail.com?subject=Valiftへのご相談" class="btn">メールで相談する</a><small>メールへの直接返信も歓迎です。</small></div></div></section>
 </main>
 <footer class="footer"><div class="wrap"><div class="footer-top"><div><a class="brand" href="#"><span class="mark" aria-hidden="true"></span>Valift<em>.</em></a><p>価値が報われる仕組みを。</p></div><div class="footer-info"><strong>事業者情報</strong><br>屋号：Valift<br>運営者：鈴木 優斗<br><a href="mailto:suzuyuto0915@gmail.com">suzuyuto0915@gmail.com</a></div></div><div class="footer-bottom"><span>© Valift</span><a href="#hero-title">ページトップへ</a></div></div></footer>
 <dialog id="demo"><div class="dialog-head"><strong>大会情報サイト — 自主制作デモ</strong><button class="close" aria-label="閉じる">×</button></div><div class="dialog-body"><h3>大会情報</h3><p>参加者が該当する大会をすぐに見つけられる表示例です。以下は架空の情報です。</p><div class="filter-group" aria-label="大会の種類"><button class="active" aria-pressed="true" data-f="all">すべて</button><button aria-pressed="false" data-f="general">一般</button><button aria-pressed="false" data-f="junior">ジュニア</button></div><div class="demo-row" data-kind="general"><div><small>1月17日</small>新春スポーツ交流大会</div><span>受付中</span></div><div class="demo-row" data-kind="general"><div><small>2月7日</small>市民スポーツ大会</div><span>案内公開</span></div><div class="demo-row" data-kind="junior"><div><small>2月28日</small>ジュニア交流会</div><span>案内公開</span></div></div></dialog>
